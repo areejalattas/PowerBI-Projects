@@ -15,8 +15,7 @@ An interactive **Power BI** dashboard built on the `job_postings_flat` dataset t
 - **Power Query:** Data ingestion, UTF-8 encoding verification, and data type formatting (`salary_year_avg`, `salary_hour_avg`, `job_country`, `job_title_short`)[cite: 7].
 - **DAX:** Custom measure (`JABS COUNTS`) for dynamic job count aggregation across visuals[cite: 7].
 
-## 🖼️ Dashboard Preview
-![Data Jobs Dashboard](dashboard.png)
+
 ## 📁 Files Included
 - `Jabs-Dashboard.pbix` — Full interactive Power BI Desktop report file.
 - `dashboard.png` — Screenshot preview of the dashboard.
