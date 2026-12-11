@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing Q1 2019 supermarket sales across branches, cities, product lines, and customer segments.
 
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](SalesReport1Qrt.png)
 
 ## 🔍 Key Highlights (January)
 - **Metrics:** **$116.29K** Total Sales | **$5.54K** Gross Income | **$110.75K** COGS.
