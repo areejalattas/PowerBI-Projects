@@ -1,21 +1,23 @@
-# Data Jobs Analysis Dashboard (Power BI)
+# 📊 Power BI Data Visualizations & Data Jobs Dashboard
 
-## 📌 Project Overview
-An interactive **Power BI** dashboard built on the `job_postings_flat` dataset to analyze global demand for data roles, compare top job titles, and explore average yearly and hourly compensation[cite: 7].
+An interactive Power BI report covering data visualization types, navigation, and a **Data Jobs Dashboard** with drill-through analysis.
 
-## 📊 Key Metrics & Insights
-- **Total Jobs Analyzed:** ~478.90K job postings (`478.895K`)[cite: 7].
-- **Average Yearly Salary:** **$120.59K** across posted roles[cite: 7].
-- **Average Hourly Salary:** **$49 / hr**[cite: 7].
-- **Top Data Roles (`WHAT ARE TOP DATA JABS?`):** Ranked breakdown by job count, led by **Data Engineer**, **Data Analyst**, and **Data Scientist**, followed by Senior Data Engineer, Business Analyst, and Software Engineer[cite: 7].
-- **Geographic Distribution (`WHERE ARE DATA JABS?`):** Interactive bubble map displaying job concentrations across countries (`job_country`) weighted by job counts (`JABS COUNTS`)[cite: 7].
+## 🗂️ Report Pages
 
-## 🛠️ Tools & Techniques Used
-- **Power BI Desktop:** Data modeling, KPI card configuration, clustered bar chart, and geospatial bubble map visualization[cite: 7].
-- **Power Query:** Data ingestion, UTF-8 encoding verification, and data type formatting (`salary_year_avg`, `salary_hour_avg`, `job_country`, `job_title_short`)[cite: 7].
-- **DAX:** Custom measure (`JABS COUNTS`) for dynamic job count aggregation across visuals[cite: 7].
+* **Intro:**
+  * `Which Chart`: Guidance on selecting appropriate chart types.
+* **Charts:**
+  * `Column & Bar` | `Line & Area` | `Common Charts` | `Map Charts` | `Uncommon Charts`
+* **Other Visuals:**
+  * `Tables` | `Cards` | `Slicers` (interactive filtering)
+* **Project:**
+  * `Data Jobs Dashboard`: Main report summarizing data job metrics and trends.
+  * `Job Title Drill Through`: Detailed view filtered by job title.
 
+## 🛠️ Tools Used
+* **Microsoft Power BI** (Visuals, Slicers, Page Navigation, Drill-Through)
 
-## 📁 Files Included
-- `Jabs-Dashboard.pbix` — Full interactive Power BI Desktop report file.
-- `dashboard.png` — Screenshot preview of the dashboard.
+## 🚀 How to Use
+1. Download the `.pbix` file from this repository.
+2. Open it in **Power BI Desktop**.
+3. Use the navigation buttons on the **Home** page and apply slicers or drill-through actions to explore the data.
