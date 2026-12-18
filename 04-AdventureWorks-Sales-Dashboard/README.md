@@ -1,9 +1,8 @@
-# AdventureWorks Sales & Orders Dashboard (Power BI)
+# 📊 AdventureWorks Sales & Orders Dashboard (Power BI)
 
-An interactive **Power BI** dashboard analyzing **AdventureWorks** sales data, tracking orders, revenue, taxes, freight, and performance by territory and time.
+Interactive Power BI report tracking sales, orders (`31K`), order details (`121.32K`), revenue (`123.22M` total due), subtotal (`109.85M`), tax (`10.19M`), shipping (`3.18M`), regional performance, and time trends.
 
-## Dashboard Preview
-![AdventureWorks Sales Dashboard](./<IMAGE_FILE_NAME>)
+![AdventureWorks Sales Dashboard](./AdventureWorks-Sales-Dashboard.png)
 
 ## Key Metrics (KPIs)
 * **Orders:** `31K`
@@ -20,5 +19,10 @@ An interactive **Power BI** dashboard analyzing **AdventureWorks** sales data, t
 * **Bar Chart:** Total Orders ranked by territory.
 
 ## Data Model & Measures
-* **Tables:** `OrderDetails`, `Orders`, `Products`, `ProductSubcategories`, `ProductCategories`, `ShipMethods`, `Territories`, `Table`.
-* **DAX Measures:** `Order`, `Order Details`, `Subtotal Amount`, `total Due`, `total freight`, `Total Tax Amount`.
+* **Tables:** `OrderDetails`, `Orders`, `Products`, `ProductSubcategories`, `ProductCategories`, `ShipMethods`, `Territories`, `Table`
+* **DAX Measures:** `Order`, `Order Details`, `Subtotal Amount`, `total Due`, `total freight`, `Total Tax Amount`
+
+## Repository Files
+* `Sales#006.pbix` — Power BI report file
+* `supermarket_sales - Sheet1.csv` — Source dataset file
+* `AdventureWorks-Sales-Dashboard.png` — Dashboard preview image (verify exact filename/extension inside `04-AdventureWorks-Sales-Dashboard`)[cite: 11, 12]
