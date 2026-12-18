@@ -2,6 +2,9 @@
 
 An interactive **Power BI** dashboard analyzing **AdventureWorks** sales data, tracking orders, revenue, taxes, freight, and performance by territory and time.
 
+## Dashboard Preview
+![AdventureWorks Sales Dashboard](./<IMAGE_FILE_NAME>)
+
 ## Key Metrics (KPIs)
 * **Orders:** `31K`
 * **Order Details:** `121.32K`
